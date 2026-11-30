@@ -23,3 +23,8 @@ class Chapter(StrEnum):
     ACCESSIBILITY = "accessibility"
     ARCHIVE = "archive"
     FINANCE = "finance"
+
+
+# The register-of-record chapter is always collected; single-exemplar waivers
+# never suppress it.
+HARD_CHAPTERS = {Chapter.REGISTRY.value}
